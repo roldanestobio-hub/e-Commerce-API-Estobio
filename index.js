@@ -18,7 +18,7 @@ app.use(express.json());
 
 const corsOptions = {
 
-    origin: ['https://e-commerce-client-estobio.vercel.app/'], 
+    origin: ['https://e-commerce-client-estobio.vercel.app'], 
     credentials: true, 
     optionsSuccessStatus: 200 
 };
